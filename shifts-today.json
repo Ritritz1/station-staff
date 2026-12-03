@@ -1,6 +1,6 @@
 {
-  "date": "Wednesday 02 December 2026",
-  "generated": "2026-12-02T04:10:11.992683+00:00",
+  "date": "Thursday 03 December 2026",
+  "generated": "2026-12-03T08:49:12.474315+00:00",
   "shifts": [
     {
       "name": "John Mcmeakin",
@@ -13,6 +13,12 @@
       "department": "The Station",
       "start": "08:00",
       "end": "17:00"
+    },
+    {
+      "name": "Dan Westgarth",
+      "department": "The Station",
+      "start": "08:00",
+      "end": "18:00"
     },
     {
       "name": "Sarah Iveson",
@@ -57,7 +63,7 @@
       "end": "17:00"
     },
     {
-      "name": "Belinda Stares",
+      "name": "Glenys Jones",
       "department": "The Station Shop",
       "start": "09:45",
       "end": "16:15"
@@ -81,19 +87,19 @@
       "end": "15:00"
     },
     {
-      "name": "Leo Vogel",
+      "name": "Riley Lister",
       "department": "The Station Cinema",
       "start": "13:00",
       "end": "18:00"
     },
     {
-      "name": "Hollie Hipkiss-Walker",
+      "name": "Chloe Mackenzie",
       "department": "The Station",
       "start": "17:00",
       "end": "22:00"
     },
     {
-      "name": "Riley Lister",
+      "name": "Poppy Gaughan",
       "department": "The Station Cinema",
       "start": "18:00",
       "end": "22:00"
