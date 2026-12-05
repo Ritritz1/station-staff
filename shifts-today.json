@@ -1,6 +1,6 @@
 {
-  "date": "Friday 04 December 2026",
-  "generated": "2026-12-04T15:45:10.242703+00:00",
+  "date": "Saturday 05 December 2026",
+  "generated": "2026-12-05T16:12:47.128889+00:00",
   "shifts": [
     {
       "name": "Wahidullah Durgai",
@@ -9,88 +9,46 @@
       "end": "10:00"
     },
     {
-      "name": "Dan Westgarth",
+      "name": "Richard Wilding",
       "department": "The Station",
       "start": "08:00",
-      "end": "18:00"
-    },
-    {
-      "name": "Holly Robinson",
-      "department": "The Station",
-      "start": "08:30",
       "end": "16:30"
     },
     {
-      "name": "Gemma Lord",
-      "department": "The Station",
-      "start": "08:30",
-      "end": "16:30"
-    },
-    {
-      "name": "Sophie Grufferty",
-      "department": "The Station",
-      "start": "08:30",
-      "end": "16:30"
-    },
-    {
-      "name": "Ella Harris",
-      "department": "The Station",
-      "start": "08:30",
-      "end": "16:30"
-    },
-    {
-      "name": "Anna Tunstall",
-      "department": "The Station",
-      "start": "09:00",
-      "end": "15:00"
-    },
-    {
-      "name": "Sharon King",
+      "name": "Glenys Jones",
       "department": "The Station Shop",
       "start": "09:45",
       "end": "16:15"
     },
     {
-      "name": "Eddy Player",
+      "name": "Hollie Hipkiss-Walker",
       "department": "The Station",
-      "start": "10:00",
-      "end": "15:00"
+      "start": "12:30",
+      "end": "22:30"
     },
     {
-      "name": "Jake Rogers",
+      "name": "Finlay Reed",
       "department": "The Station Cinema",
       "start": "12:30",
       "end": "18:30"
     },
     {
-      "name": "Tracy Stanton",
-      "department": "The Station Building",
-      "start": "13:00",
-      "end": "15:00"
-    },
-    {
-      "name": "Riley Lister",
-      "department": "The Station Cinema",
-      "start": "13:00",
-      "end": "19:00"
-    },
-    {
-      "name": "Dan Eldred",
-      "department": "The Station Cinema",
-      "start": "14:00",
-      "end": "22:00"
-    },
-    {
-      "name": "Leo Vogel",
+      "name": "Isabelle Bannister",
       "department": "The Station Cinema",
       "start": "18:00",
       "end": "22:00"
     },
     {
-      "name": "Isabelle Bannister",
+      "name": "Eddy Player",
+      "department": "The Station",
+      "start": "18:00",
+      "end": "21:00"
+    },
+    {
+      "name": "Jake Rogers",
       "department": "The Station Cinema",
-      "start": "19:00",
-      "end": "22:00"
+      "start": "18:00",
+      "end": "21:00"
     }
   ]
 }
