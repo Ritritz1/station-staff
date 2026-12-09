@@ -1,6 +1,6 @@
 {
-  "date": "Tuesday 08 December 2026",
-  "generated": "2026-12-08T19:24:16.443630+00:00",
+  "date": "Wednesday 09 December 2026",
+  "generated": "2026-12-09T22:12:31.197348+00:00",
   "shifts": [
     {
       "name": "John Mcmeakin",
@@ -15,10 +15,10 @@
       "end": "17:00"
     },
     {
-      "name": "Dan Westgarth",
+      "name": "Sarah Iveson",
       "department": "The Station",
-      "start": "08:00",
-      "end": "18:00"
+      "start": "08:30",
+      "end": "16:30"
     },
     {
       "name": "Holly Robinson",
@@ -39,13 +39,19 @@
       "end": "16:30"
     },
     {
+      "name": "Ella Harris",
+      "department": "The Station",
+      "start": "08:30",
+      "end": "16:30"
+    },
+    {
       "name": "Anna Tunstall",
       "department": "The Station",
       "start": "09:00",
       "end": "16:30"
     },
     {
-      "name": "Sharon King",
+      "name": "Belinda Stares",
       "department": "The Station Shop",
       "start": "09:45",
       "end": "16:15"
@@ -63,19 +69,31 @@
       "end": "18:30"
     },
     {
-      "name": "Poppy Gaughan",
+      "name": "Tracy Stanton",
+      "department": "The Station Building",
+      "start": "13:00",
+      "end": "15:00"
+    },
+    {
+      "name": "Leo Vogel",
       "department": "The Station Cinema",
       "start": "13:00",
       "end": "18:00"
     },
     {
-      "name": "Eddy Player",
+      "name": "Hollie Hipkiss-Walker",
       "department": "The Station",
-      "start": "14:00",
+      "start": "16:30",
       "end": "22:15"
     },
     {
-      "name": "Leo Vogel",
+      "name": "Eddy Player",
+      "department": "The Station",
+      "start": "17:30",
+      "end": "20:30"
+    },
+    {
+      "name": "Finlay Reed",
       "department": "The Station Cinema",
       "start": "18:00",
       "end": "22:15"
